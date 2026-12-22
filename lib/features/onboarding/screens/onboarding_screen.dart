@@ -129,7 +129,10 @@ class _OnboardingPageView extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(_page.title, style: AppTextStyles.heading),
+                  Padding(
+                    padding: const EdgeInsets.only(right: 60),
+                    child: Text(_page.title, style: AppTextStyles.heading),
+                  ),
                   const SizedBox(height: 4),
                   Padding(
                     padding: const EdgeInsets.only(right: 40),
