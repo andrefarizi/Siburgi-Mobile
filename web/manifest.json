@@ -1,6 +1,6 @@
 {
-    "name": "siburgi",
-    "short_name": "siburgi",
+    "name": "SiBurgi",
+    "short_name": "SiBurgi",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
