@@ -108,9 +108,10 @@ class AuthLayout extends StatelessWidget {
             onPressed: onSubmit,
           ),
           Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              Text(switchQuestion, style: AppTextStyles.caption),
+              Expanded(
+                child: Text(switchQuestion, style: AppTextStyles.caption),
+              ),
               TextButton(
                 onPressed: onSwitch,
                 style: TextButton.styleFrom(padding: EdgeInsets.zero),
