@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 import '../core/theme/app_theme.dart';
 import '../roles/customer/state/customer_store.dart';
@@ -36,7 +37,11 @@ class _SiBurgiAppState extends State<SiBurgiApp> {
         onGenerateInitialRoutes: (name) => [
           AppRouter.onGenerateRoute(RouteSettings(name: name)),
         ],
-        builder: (context, child) => _PhoneFrame(child: child!),
+        // Ikon status bar gelap karena hampir semua layar berlatar terang.
+        builder: (context, child) => AnnotatedRegion<SystemUiOverlayStyle>(
+          value: SystemUiOverlayStyle.dark,
+          child: _PhoneFrame(child: child!),
+        ),
       ),
     );
   }
