@@ -3,9 +3,9 @@
     "short_name": "SiBurgi",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#FEFAF9",
+    "theme_color": "#649E49",
+    "description": "Aplikasi pemesanan burger SiBurgi.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
